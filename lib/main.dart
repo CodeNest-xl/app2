@@ -305,3 +305,4 @@ class TransactionList extends StatelessWidget {
     );
   }
 }
+
